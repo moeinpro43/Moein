@@ -1,6 +1,243 @@
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp4bmNWN3U3STlkNFJIMjJ0R3ZfY2lzaml0WGV6ODAwMw@13.140.198.99:7341#%40Tunder_Vpn%F0%9F%8E%A8%206
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.178.242:19999#%40Tunder_Vpn%F0%9F%8E%A8%205
-vless://507138da-7e9c-45e5-b72c-2afacab290a5@150.40.126.64:443?security=reality&encryption=none&pbk=vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=rs01.importmsk.org#%40Tunder_Vpn%F0%9F%8E%A8%204
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.70.235.6:443#%40Tunder_Vpn%F0%9F%8E%A8%203
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpVS3JBZHVhV29qZndkOHJU@20.166.62.71:443#%40Tunder_Vpn%F0%9F%8E%A8%202
-vless://b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4@aws32-6220.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dqstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws32-6220.ir-learn.com#%40Tunder_Vpn%F0%9F%8E%A8%201
+{
+  "dns" : {
+    "disableCache" : false,
+    "disableFallback" : false,
+    "disableFallbackIfMatch" : false,
+    "hosts" : {
+      "cloudflare-dns.com" : [
+        "104.16.248.249",
+        "104.16.249.249",
+        "2606:4700::6810:f8f9",
+        "2606:4700::6810:f9f9"
+      ],
+      "common.dot.dns.yandex.net" : [
+        "77.88.8.8",
+        "77.88.8.1",
+        "2a02:6b8::feed:0ff",
+        "2a02:6b8:0:1::feed:0ff"
+      ],
+      "dns.alidns.com" : [
+        "223.5.5.5",
+        "223.6.6.6",
+        "2400:3200::1",
+        "2400:3200:baba::1"
+      ],
+      "dns.cloudflare.com" : [
+        "104.16.132.229",
+        "104.16.133.229",
+        "2606:4700::6810:84e5",
+        "2606:4700::6810:85e5"
+      ],
+      "dns.google" : [
+        "8.8.8.8",
+        "8.8.4.4",
+        "2001:4860:4860::8888",
+        "2001:4860:4860::8844"
+      ],
+      "dns.quad9.net" : [
+        "9.9.9.9",
+        "149.112.112.112",
+        "2620:fe::fe",
+        "2620:fe::9"
+      ],
+      "domain:googleapis.cn" : "googleapis.com",
+      "dot.pub" : [
+        "1.12.12.12",
+        "120.53.53.53"
+      ],
+      "game.celvixo.ir" : "107.181.155.115",
+      "one.one.one.one" : [
+        "1.1.1.1",
+        "1.0.0.1",
+        "2606:4700:4700::1111",
+        "2606:4700:4700::1001"
+      ]
+    },
+    "queryStrategy" : "UseIP",
+    "servers" : [
+      "1.1.1.1"
+    ],
+    "tag" : "0906ED3A-EAC5-4750-B1C4-3774A014D5AC"
+  },
+  "inbounds" : [
+    {
+      "listen" : "127.0.0.1",
+      "port" : 58072,
+      "protocol" : "socks",
+      "settings" : {
+        "auth" : "noauth",
+        "udp" : true,
+        "userLevel" : 8
+      },
+      "sniffing" : {
+        "destOverride" : [
+          "tls",
+          "http",
+          "quic"
+        ],
+        "domainsExcluded" : [
+          "courier.push.apple.com"
+        ],
+        "enabled" : true,
+        "metadataOnly" : false,
+        "routeOnly" : true
+      },
+      "tag" : "socks"
+    },
+    {
+      "listen" : "127.0.0.1",
+      "port" : 58073,
+      "protocol" : "socks",
+      "settings" : {
+        "auth" : "noauth",
+        "udp" : true,
+        "userLevel" : 8
+      },
+      "tag" : "directSocks"
+    }
+  ],
+  "log" : {
+    "access" : "/private/var/mobile/Containers/Shared/AppGroup/368A5579-4646-453E-8DFF-9386348E495E/access.log",
+    "dnsLog" : false,
+    "error" : "/private/var/mobile/Containers/Shared/AppGroup/368A5579-4646-453E-8DFF-9386348E495E/error.log",
+    "loglevel" : "none"
+  },
+  "outbounds" : [
+    {
+      "mux" : {
+        "concurrency" : -1,
+        "enabled" : false
+      },
+      "protocol" : "VLESS",
+      "settings" : {
+        "vnext" : [
+          {
+            "address" : "game.celvixo.ir",
+            "port" : 2087,
+            "users" : [
+              {
+                "encryption" : "none",
+                "id" : "dbdb91ac-da29-4f04-3f24-01cab3e97c71",
+                "level" : 8
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings" : {
+        "network" : "ws",
+        "sockopt" : {
+          "domainStrategy" : "UseIP",
+          "happyEyeballs" : {
+            "interleave" : 2,
+            "maxConcurrentTry" : 4,
+            "prioritizeIPv6" : false,
+            "tryDelayMs" : 250
+          }
+        },
+        "wsSettings" : {
+          "host" : "cp.xelzano.ir",
+          "path" : "/"
+        }
+      },
+      "tag" : "proxy"
+    },
+    {
+      "protocol" : "freedom",
+      "streamSettings" : {
+        "network" : "tcp",
+        "sockopt" : {
+          "domainStrategy" : "UseIP"
+        }
+      },
+      "tag" : "direct"
+    },
+    {
+      "protocol" : "blackhole",
+      "settings" : {
+        "response" : {
+          "type" : "none"
+        }
+      },
+      "tag" : "block"
+    }
+  ],
+  "policy" : {
+    "levels" : {
+      "8" : {
+        "bufferSize" : 0,
+        "connIdle" : 30,
+        "downlinkOnly" : 1,
+        "handshake" : 4,
+        "statsUserDownlink" : false,
+        "statsUserUplink" : false,
+        "uplinkOnly" : 1
+      }
+    },
+    "system" : {
+      "statsOutboundDownlink" : true,
+      "statsOutboundUplink" : true
+    }
+  },
+  "remarks" : "یا معین الضعفا",
+  "routing" : {
+    "balancers" : [
+
+    ],
+    "domainStrategy" : "AsIs",
+    "rules" : [
+      {
+        "ip" : "1.1.1.1",
+        "outboundTag" : "proxy",
+        "port" : "53",
+        "ruleTag" : "rule-0",
+        "type" : "field"
+      },
+      {
+        "ip" : "8.8.8.8",
+        "outboundTag" : "direct",
+        "port" : "53",
+        "ruleTag" : "rule-1",
+        "type" : "field"
+      },
+      {
+        "inboundTag" : "directSocks",
+        "outboundTag" : "direct",
+        "ruleTag" : "rule-2",
+        "type" : "field"
+      },
+      {
+        "network" : "udp",
+        "outboundTag" : "block",
+        "port" : "443",
+        "ruleTag" : "rule-3"
+      },
+      {
+        "ip" : "geoip:private",
+        "outboundTag" : "direct",
+        "ruleTag" : "rule-4"
+      },
+      {
+        "domain" : "geosite:private",
+        "outboundTag" : "direct",
+        "ruleTag" : "rule-5"
+      },
+      {
+        "domain" : [
+          "domain:ir",
+          "geosite:category-ir"
+        ],
+        "outboundTag" : "direct",
+        "ruleTag" : "rule-6"
+      },
+      {
+        "ip" : "geoip:ir",
+        "outboundTag" : "direct",
+        "ruleTag" : "rule-7"
+      }
+    ]
+  },
+  "stats" : {
+
+  }
+}
